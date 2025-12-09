@@ -1,0 +1,11 @@
+streamlit
+sqlalchemy
+pydantic
+python-dotenv
+openai
+streamlit>=1.37.0
+openai>=1.40.0
+pydantic>=2.8.0
+git init
+git add .
+git commit -m "URMC referral prototype initial version"
